@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:orientation="vertical"
+    android:padding="5dp">
+
+    <TextView
+        android:id="@+id/widget_score"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="Рахунок: 0 | Рекорд: 0"
+        android:textColor="#4CAF50"
+        android:textSize="12sp" />
+
+    <TextView
+        android:id="@+id/widget_screen"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#000000"
+        android:gravity="center"
+        android:textColor="#4CAF50"
+        android:textSize="14sp"
+        android:typeface="monospace" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:paddingTop="5dp">
+
+        <Button
+            android:id="@+id/btn_up"
+            android:layout_width="45dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:backgroundTint="#333333"
+            android:text="▲" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btn_left"
+                android:layout_width="45dp"
+                android:layout_height="40dp"
+                android:backgroundTint="#333333"
+                android:text="◀" />
+
+            <TextView
+                android:layout_width="45dp"
+                android:layout_height="40dp" />
+
+            <Button
+                android:id="@+id/btn_right"
+                android:layout_width="45dp"
+                android:layout_height="40dp"
+                android:backgroundTint="#333333"
+                android:text="▶" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btn_down"
+            android:layout_width="45dp"
+            android:layout_height="40dp"
+            android:layout_gravity="center"
+            android:backgroundTint="#333333"
+            android:text="▼" />
+    </LinearLayout>
+</LinearLayout>
